@@ -8,3 +8,7 @@
    
 
   console.log(  jednacina(1,2),jednacina2(2,3,4));
+
+  // NOVE PROMENE 
+  //aSASDASDASD/
+  //ASDASDASDASDASD
